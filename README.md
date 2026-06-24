@@ -65,5 +65,5 @@ Depth Type: Absolute (metric depth in meters) which is the best
 ## Result
 
 <p align="center">
-  <img src="depth_output/output.gi" width="200%" />
+  <img src="depth_output/output.gi" width="100%" />
 </p>
