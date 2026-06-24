@@ -63,4 +63,7 @@ Backbone: BEiT-Large + bin-based decoder
 Depth Type: Absolute (metric depth in meters) which is the best 
 
 ## Result
-![Result](depth_output/output.gif)
+
+<p align="center">
+  <img src="depth_output/output.gi" width="100%" />
+</p>
